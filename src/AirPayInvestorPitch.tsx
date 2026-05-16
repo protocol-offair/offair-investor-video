@@ -208,7 +208,7 @@ function Footer() {
       }}
     >
       <span>airpay.digital-directive.com</span>
-      <span>github.com/cardozoarthur/airpay</span>
+      <span>github.com/protocol-offair</span>
     </div>
   );
 }

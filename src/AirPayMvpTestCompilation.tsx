@@ -420,7 +420,7 @@ function Outro({ language }: { language: Language }) {
           : "The next evidence pass should close final reconciliation with no pending commitment after sync."}
       </div>
       <div style={{ position: "absolute", left: 92, bottom: 82, fontSize: 24, color: colors.muted }}>
-        airpay.digital-directive.com  |  github.com/cardozoarthur/airpay
+        airpay.digital-directive.com  |  github.com/protocol-offair
       </div>
     </AbsoluteFill>
   );

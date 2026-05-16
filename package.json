@@ -1,5 +1,5 @@
 {
-  "name": "@airpay/investor-video",
+  "name": "@protocol-offair/investor-video",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -40,6 +40,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/protocol-offair/airpay-investor-video.git"
+    "url": "git+https://github.com/protocol-offair/offair-investor-video.git"
   }
 }

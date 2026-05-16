@@ -1,11 +1,24 @@
-# AirPay Investor Video
+# OffAir Investor Video
 
-Projeto Remotion para pitch, vídeos de MVP, onboarding, gateway admin demo e materiais audiovisuais do ecossistema AirPay.
+OffAir Investor Video contains Remotion compositions and media tooling for product videos, investor pitch assets, onboarding videos and demo recordings.
 
-## Origem
+Portuguese version: [README.pt-BR.md](./README.pt-BR.md)
 
-Este repositório foi separado do monorepo AirPay em 2026-05-16 para deixar o ecossistema com fronteiras claras por produto.
+## Scope
 
-## Organização prevista
+- Remotion compositions.
+- Voiceover and muxing scripts.
+- MVP test compilation videos.
+- Gateway/admin demo video flows.
 
-Repositório alvo: `protocol-offair/airpay-investor-video`.
+## Development
+
+```bash
+npm install
+npm run preview
+npm run render
+```
+
+## Boundaries
+
+This repository is media tooling only. Product code, protocol code and deployment manifests live in separate repositories.
