@@ -1,0 +1,1 @@
+Cenário um: cem por cento online. Os dois dispositivos estavam com rede ativa. Primeiro, o receiver foi armado no Samsung. Em seguida, o POCO iniciou o envio de zero vírgula zero um. Os logs registraram prepare receiver e offline send, sem erro de automação capturado. Esta amostra valida o fluxo com conectividade dos dois lados.

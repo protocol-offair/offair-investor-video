@@ -1,0 +1,1 @@
+Scenario two: hybrid with sender online and receiver offline. The Samsung receiver was armed first. Then Samsung network access was disabled and ping confirmed network unreachable. The POCO stayed online and sent the transaction. This sample validates the case where the payer still has internet, while the receiver is disconnected.

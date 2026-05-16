@@ -1,0 +1,1 @@
+Em conjunto, estes quatro testes cobrem o núcleo do MVP: transação online, os dois modos híbridos e transação offline com sincronização posterior iniciada. O limite atual também fica explícito: transporte local e promessa offline funcionam, enquanto a reconciliação final ainda precisa ser comprovada sem compromisso pendente na próxima rodada.

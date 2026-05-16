@@ -1,0 +1,1 @@
+Cenário dois: híbrido com sender online e receiver offline. O Samsung foi armado primeiro. Depois, a rede do Samsung foi desligada e o ping confirmou network unreachable. O POCO continuou online e enviou a transação. Esta amostra valida o caso em que quem paga ainda tem internet, mas quem recebe está desconectado.

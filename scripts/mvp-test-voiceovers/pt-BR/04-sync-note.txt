@@ -1,0 +1,1 @@
+Neste ponto, a automação dispara sync protocol no Samsung depois que a rede volta. O manifesto registra que ainda havia um compromisso aguardando liquidação ao final. Portanto, esta gravação deve ser apresentada como fluxo offline com tentativa de sincronização posterior, não como prova limpa de liquidação final sem pendências.

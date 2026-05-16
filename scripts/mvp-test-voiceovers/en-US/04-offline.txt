@@ -1,0 +1,1 @@
+Scenario four: one hundred percent offline. Both devices had no network. The Samsung was armed, the POCO sent the signed local promise, and then Samsung network access was restored to trigger sync protocol. This sample proves local offline transport and offline promise creation.

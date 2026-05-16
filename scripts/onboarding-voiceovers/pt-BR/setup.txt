@@ -1,0 +1,5 @@
+Como criar a conta local e a carteira.
+
+Primeiro, o AirPay cria um usuário local neste dispositivo. Esse login protege a abertura do app, mas não substitui a recuperação da carteira. Preencha nome, email e senha local, então desbloqueie o app.
+
+Na tela inicial, crie uma carteira mnemônica. A seed privada é gerada no dispositivo, e o protocolo ancora apenas chaves públicas. Depois que a carteira aparecer, faça o backup das palavras em um local privado e confirme o backup. A partir daí, os fluxos de receber e enviar ficam disponíveis para o onboarding normal.

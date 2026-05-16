@@ -1,0 +1,5 @@
+Como receber com o AirPay.
+
+Abra Receber para mostrar o endereço da carteira e o QR code de transferências online. Para pagamentos offline, desça até Descoberta de dispositivo e P2P Beam. O modo receptor publica o bootstrap local por NFC quando o hardware suporta e expõe a sessão Bluetooth criptografada.
+
+Com um único emulador, o tutorial para na preparação do receptor. Em um segundo dispositivo real, o pagador seleciona este receptor, envia a promessa assinada, e o compromisso recebido aparece nesta tela antes da sincronização posterior.

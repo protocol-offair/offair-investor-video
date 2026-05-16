@@ -1,0 +1,1 @@
+At this point, the automation triggers sync protocol on the Samsung after network access returns. The manifest still recorded one commitment waiting for settlement at the end. So this recording should be presented as offline flow with a later synchronization attempt, not as clean proof of final settlement with no pending commitment.

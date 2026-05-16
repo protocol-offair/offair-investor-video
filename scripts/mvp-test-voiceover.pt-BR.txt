@@ -1,0 +1,11 @@
+Este vídeo reúne os testes funcionais do MVP AirPay gravados em dois dispositivos Android reais: POCO X7 Pro como sender e Samsung Tab S9 FE Plus como receiver. As execuções foram controladas por ADB, sem Maestro, com notificações suprimidas para preservar a tela limpa.
+
+No primeiro cenário, cem por cento online, os dois dispositivos estavam com rede. O receiver foi armado no Samsung, o POCO iniciou o envio de zero vírgula zero um, e os logs registraram prepare receiver e offline send sem erro capturado. Esta amostra valida o fluxo com conectividade dos dois lados.
+
+No segundo cenário, híbrido com sender online e receiver offline, o Samsung foi armado primeiro. Depois a rede do Samsung foi desligada e o ping confirmou network unreachable. O POCO continuou online e enviou a transação. Esta amostra valida o caso em que quem paga ainda tem internet, mas quem recebe está desconectado.
+
+No terceiro cenário, híbrido com receiver online e sender offline, o Samsung permaneceu conectado e preparado para receber. O POCO teve Wi-Fi e dados móveis desligados antes do envio. Esta amostra valida o caso inverso: o pagador está offline, mas o recebedor ainda consegue manter o fluxo híbrido ativo.
+
+No quarto cenário, cem por cento offline, os dois dispositivos ficaram sem rede. O Samsung foi armado, o POCO enviou a promessa local assinada, e depois a rede do Samsung foi reativada para disparar sync protocol. O material comprova o fluxo offline e a tentativa de sincronização posterior. O manifesto registra que ainda havia um compromisso aguardando liquidação ao final, então a liquidação totalmente limpa deve ser tratada como próxima validação.
+
+Em conjunto, estes vídeos mostram o MVP operando nos quatro modos críticos: online, dois híbridos e offline com sincronização posterior. Eles também deixam claro o limite atual: o transporte e a criação de promessa offline funcionam, enquanto a reconciliação final ainda precisa ser comprovada sem pendências na próxima rodada.

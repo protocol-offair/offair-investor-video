@@ -1,0 +1,1 @@
+Cenário quatro: cem por cento offline. Os dois dispositivos ficaram sem rede. O Samsung foi armado, o POCO enviou a promessa local assinada, e depois a rede do Samsung foi reativada para disparar sync protocol. Esta amostra comprova o transporte offline e a criação da promessa local.

@@ -1,0 +1,5 @@
+How to receive with AirPay.
+
+Open Receive to show the wallet address and the QR code for online transfers. For offline payments, move down to Device Discovery and P2P Beam. The receiver mode publishes the local bootstrap over NFC when the hardware supports it and exposes the encrypted Bluetooth session.
+
+With a single emulator, the tutorial stops at receiver preparation. On a real second device, the sender selects this receiver, sends the signed promise, and the incoming commitment appears in this screen before later synchronization.

@@ -1,0 +1,11 @@
+Este é o próximo passo do AirPay: o Gateway online para pagamentos em SOL na Solana devnet.
+
+O painel administrativo conecta com a API local, carrega o status da rede, mostra o modo dry-run, a taxa de zero vírgula sete por cento e os contadores de intents, settlements e webhooks.
+
+Para o merchant, a tela cria uma intent de teste, gera uma wallet temporária e retorna um link Solana Pay com reference. O cliente pode pagar com AirPay ou com outra wallet Solana compatível.
+
+Depois do pagamento, o listener procura a referência on-chain, valida a transferência para a wallet temporária e o worker faz a reconciliação, o cálculo da taxa e o disparo dos webhooks.
+
+Por padrão, o settlement está protegido em dry-run. Para executar on-chain, é necessário configurar o segredo das wallets efêmeras, a wallet de settlement e o fee payer.
+
+Assim o produto fica pronto para testes reais na rede Solana, mantendo o escopo SOL-only: sem stablecoins, sem câmbio e sem linguagem de banco.

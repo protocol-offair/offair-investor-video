@@ -1,0 +1,19 @@
+AirPay is resilient peer to peer payment infrastructure for a world where connectivity is not always guaranteed.
+
+The market has already proven the demand. Digital wallets moved thirteen point nine trillion dollars in transaction value in twenty twenty three, with projection above twenty five trillion by twenty twenty seven.
+
+But there is a structural failure mode. When mobile networks drop, venues get congested, or rural communities lose coverage, many digital payment systems simply stop.
+
+AirPay creates a more resilient route. Online, a payment can settle in real time through Solana. In hybrid mode, one connected device keeps the flow alive. When both devices are offline, the app creates a signed, policy-bounded promise for deferred synchronization.
+
+Offline, the system does not sell blind trust. It manages controlled risk. NFC bootstraps the session. BLE carries the local payload. The wallet signs on the device. Amount, capacity, and device state are checked before a promise leaves the wallet.
+
+Each commitment is written to a local journal with integrity evidence. When connectivity returns, the queue reconciles, and Solana becomes the final audit and settlement layer.
+
+The architecture separates responsibility. Mobile holds keys and signs. The shared protocol defines payloads, hashes, and rules. The backend registers devices, provisions offline budget, and reconciles. The Anchor program organizes claims, reserves, and batches.
+
+The MVP is self-custody by design. The seed stays on the device. The private key never leaves the wallet. The backend cannot move user funds. AirPay is wallet and protocol software, not a bank, custodian, or fiat rail.
+
+Today, the MVP demonstrates one hundred percent online transactions, both hybrid cases, and one hundred percent offline transactions with later synchronization. The project is public: Android app, website, backend, protocol, Solana contract, and latest APK path.
+
+AirPay makes resilient payments a default capability. Invest, build, and partner in the next generation of offline first payments.

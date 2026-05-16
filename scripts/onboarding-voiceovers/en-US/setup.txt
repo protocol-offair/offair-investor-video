@@ -1,0 +1,5 @@
+How to create the local account and wallet.
+
+First, AirPay creates a local user on this device. This login protects the app shell, but it does not replace wallet recovery. Fill in the name, email, and local password, then unlock the app.
+
+On the Home screen, create a mnemonic wallet. The private seed is generated on the device, and only public keys are anchored by the protocol. After the wallet appears, back up the words privately and confirm the backup. From that point, the receive and send flows become available for normal onboarding.

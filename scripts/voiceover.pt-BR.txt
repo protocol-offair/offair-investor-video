@@ -1,0 +1,19 @@
+AirPay e uma infraestrutura de pagamentos P2P resiliente para um mundo onde conectividade nem sempre e garantida.
+
+O mercado ja provou a demanda. Carteiras digitais movimentaram treze virgula nove trilhoes de dolares em dois mil e vinte e tres, com projecao acima de vinte e cinco trilhoes ate dois mil e vinte e sete.
+
+Mas existe uma falha estrutural. Quando a rede movel cai, um evento congestiona ou uma comunidade rural perde conexao, muitos pagamentos digitais simplesmente param.
+
+AirPay cria uma rota mais resiliente. Online, a transacao pode liquidar em tempo real na Solana. No modo hibrido, um dispositivo conectado mantem o fluxo vivo. Quando os dois estao offline, o app cria uma promessa assinada, limitada por politica, para sincronizacao posterior.
+
+Offline, o sistema nao vende confianca cega. Ele trabalha com risco controlado. NFC inicia a sessao. BLE transporta o payload local. A carteira assina no aparelho. Valor, capacidade e estado do device sao verificados antes da promessa sair.
+
+Cada compromisso fica em um journal local com evidencias de integridade. Quando a conectividade volta, a fila e reconciliada, e a Solana funciona como camada final de auditoria e liquidacao.
+
+A arquitetura separa responsabilidades. O mobile guarda chaves e assina. O protocolo compartilhado define payloads, hashes e regras. O backend registra dispositivos, provisiona orcamento offline e reconcilia. O contrato Anchor organiza claims, reservas e lotes.
+
+O MVP foi desenhado para autocustodia. A seed fica no dispositivo. A chave privada nao sai da carteira. O backend nao consegue movimentar fundos. AirPay e software de carteira e protocolo, nao um banco, custodiante ou trilho fiat.
+
+Hoje, o MVP demonstra transacao cem por cento online, os dois casos hibridos, e transacao cem por cento offline com sincronizacao posterior. O projeto e publico: app Android, website, backend, protocolo, contrato Solana e APK mais recente.
+
+AirPay torna pagamentos resilientes uma capacidade padrao. Invista, construa e seja parceiro na proxima geracao de pagamentos offline first.

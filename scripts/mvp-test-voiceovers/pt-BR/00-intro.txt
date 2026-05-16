@@ -1,0 +1,1 @@
+Este vídeo reúne os testes funcionais do MVP AirPay gravados em dois dispositivos Android reais. O POCO X7 Pro opera como sender, o Samsung Tab S9 FE Plus opera como receiver. As execuções foram controladas por ADB, sem Maestro, com notificações suprimidas para manter as telas limpas.

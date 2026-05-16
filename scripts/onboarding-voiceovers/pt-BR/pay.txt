@@ -1,0 +1,5 @@
+Como pagar ou transferir com o AirPay.
+
+Abra Enviar para revisar o estado da carteira antes de criar um pagamento. O cartão superior mostra SOL confirmado, capacidade de promessa disponível e status da reserva. Transferências diretas de SOL podem ser assinadas para a Solana quando a carteira tem saldo.
+
+Para pagamento offline, o AirPay procura receptores próximos por Bluetooth enquanto o NFC pode ajudar a travar o par exato. Com um único emulador não existe um segundo receptor para selecionar, então o fluxo para na descoberta e preparação da transferência. No uso real, selecione o receptor, informe o valor, revise o alerta se aparecer, e confirme o compromisso assinado.

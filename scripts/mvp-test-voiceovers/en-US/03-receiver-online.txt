@@ -1,0 +1,1 @@
+Scenario three: hybrid with receiver online and sender offline. The Samsung stayed connected and ready to receive. Before sending, Wi-Fi and mobile data were disabled on the POCO. This sample validates the inverse case: the payer is offline, but the receiver can still keep the hybrid flow alive.

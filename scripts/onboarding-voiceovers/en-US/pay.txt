@@ -1,0 +1,5 @@
+How to pay or transfer with AirPay.
+
+Open Send to review the wallet state before creating a payment. The top card shows confirmed SOL, available promise capacity, and reserve status. Direct SOL transfers can be signed for Solana when the wallet has funds.
+
+For offline payment, AirPay scans nearby receivers with Bluetooth while NFC can help lock the exact peer. With one emulator there is no second receiver to select, so the flow stops at discovery and transfer preparation. In real use, select the receiver, enter the amount, review the warning if one appears, and confirm the signed commitment.

@@ -1,0 +1,7 @@
+OffAir reserve is managed inside the Send screen.
+
+The status card shows three values: confirmed SOL, promise capacity available, and SOL in reserve. If the reserve is zero, AirPay blocks offline promises and tells the sender to fund reserve first.
+
+Scroll to Reserve vault. This is where the sender enters a SOL amount and taps Fund reserve. The Anchor program locks that SOL in the sender reserve vault and mints sender-side OffAir capacity.
+
+Later, an offline payment consumes that capacity as a signed promise. When the receiver comes back online, the promise can be claimed and settled from the reserved SOL.

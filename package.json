@@ -1,0 +1,45 @@
+{
+  "name": "@airpay/investor-video",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "preview": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts AirPayInvestorPitch ../../test-artifacts/videos/airpay-investor-motion-preview.png --frame=360 --scale=0.5",
+    "still:mvp-tests": "remotion still src/index.ts AirPayMvpTestsEN ../../test-artifacts/videos/airpay-mvp-tests-preview.png --frame=300 --scale=0.5",
+    "render": "remotion render src/index.ts AirPayInvestorPitch ../../test-artifacts/videos/airpay-investor-motion-2026-05-10.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p",
+    "render:mvp-tests:pt-br": "remotion render src/index.ts AirPayMvpTestsPTBR ../../test-artifacts/videos/airpay-mvp-tests-pt-BR-2026-05-10.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p",
+    "render:mvp-tests:en": "remotion render src/index.ts AirPayMvpTestsEN ../../test-artifacts/videos/airpay-mvp-tests-en-2026-05-10.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p",
+    "render:hackathon-qr": "remotion render src/index.ts AirPayHackathonQr ../../test-artifacts/videos/airpay-hackathon-qr-en-2026-05-10.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p",
+    "capture:gateway-admin": "node scripts/capture-gateway-admin-demo.mjs",
+    "voiceover:gateway-admin": "node scripts/generate-gateway-admin-voiceover.mjs",
+    "render:gateway-admin": "remotion render src/index.ts AirPayGatewayAdminDemoPTBR ../../test-artifacts/videos/airpay-gateway-admin-demo-pt-BR-2026-05-14.mp4 --codec=h264 --crf=24 --pixel-format=yuv420p",
+    "compile:mvp-tests": "node scripts/build-mvp-test-compilation.mjs",
+    "voiceover": "node scripts/generate-paperclip-voiceovers.mjs",
+    "voiceover:hackathon-qr": "node scripts/generate-hackathon-qr-voiceover.mjs",
+    "voiceover:mvp-tests": "node scripts/generate-mvp-test-voiceovers.mjs",
+    "voiceover:onboarding": "node scripts/generate-onboarding-voiceovers.mjs",
+    "compile:onboarding": "node scripts/build-onboarding-tutorials.mjs",
+    "mux:pt-br": "remotion ffmpeg -y -i ../../test-artifacts/videos/airpay-investor-motion-2026-05-10.mp4 -i public/audio/airpay-investor-pt-BR.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 160k -filter:a \"atempo=1.035,loudnorm=I=-16:TP=-1.5:LRA=11\" -t 116.053333 -movflags +faststart ../../test-artifacts/videos/airpay-investor-motion-pt-BR-2026-05-10.mp4",
+    "mux:en": "remotion ffmpeg -y -i ../../test-artifacts/videos/airpay-investor-motion-2026-05-10.mp4 -i public/audio/airpay-investor-en-US.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 160k -filter:a \"atempo=1.065,loudnorm=I=-16:TP=-1.5:LRA=11\" -t 116.053333 -movflags +faststart ../../test-artifacts/videos/airpay-investor-motion-en-2026-05-10.mp4"
+  },
+  "dependencies": {
+    "@remotion/media": "^4.0.459",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "4.0.459",
+    "sharp": "^0.34.5",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.459",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/airpay-protocol/airpay-investor-video.git"
+  }
+}

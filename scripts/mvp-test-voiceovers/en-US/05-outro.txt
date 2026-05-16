@@ -1,0 +1,1 @@
+Together, these four tests cover the MVP core: online transaction, both hybrid modes, and offline transaction with later synchronization initiated. The current limit is also explicit: local transport and offline promise creation work, while final reconciliation still needs to be proven with no pending commitment in the next round.

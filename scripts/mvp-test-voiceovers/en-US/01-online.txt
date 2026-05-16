@@ -1,0 +1,1 @@
+Scenario one: one hundred percent online. Both devices had active network access. First, the receiver was armed on the Samsung. Then, the POCO started a zero point zero one transfer. The logs recorded prepare receiver and offline send, with no captured automation error. This sample validates the flow when both sides are connected.

@@ -1,0 +1,5 @@
+I am competing in Frontier Hackathon 2026 with AirPay.
+
+AirPay is a resilient peer-to-peer payment protocol for online settlement, hybrid recovery, and signed offline promises on Solana.
+
+Scan the QR code to explore the project on Colosseum Arena, review the MVP, and follow the build.

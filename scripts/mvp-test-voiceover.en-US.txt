@@ -1,0 +1,11 @@
+This video compiles the AirPay MVP functional tests recorded on two real Android devices: a POCO X7 Pro as sender and a Samsung Tab S9 FE Plus as receiver. The runs were controlled through ADB, not Maestro, with notifications suppressed to keep the screens clean.
+
+In the first scenario, one hundred percent online, both devices had network access. The receiver was armed on the Samsung, the POCO started a zero point zero one transfer, and the logs recorded prepare receiver and offline send without a captured automation error. This sample validates the flow when both sides are connected.
+
+In the second scenario, hybrid with sender online and receiver offline, the Samsung receiver was armed first. Then Samsung network access was disabled and ping confirmed network unreachable. The POCO stayed online and sent the transaction. This sample validates the case where the payer still has internet, while the receiver is disconnected.
+
+In the third scenario, hybrid with receiver online and sender offline, the Samsung stayed connected and ready to receive. Wi-Fi and mobile data were disabled on the POCO before sending. This sample validates the inverse case: the payer is offline, but the receiver can still keep the hybrid flow alive.
+
+In the fourth scenario, one hundred percent offline, both devices had no network. The Samsung was armed, the POCO sent the signed local promise, and then Samsung network access was restored to trigger sync protocol. The material proves the offline flow and the later synchronization attempt. The manifest still recorded one commitment waiting for settlement at the end, so a completely clean settlement must be treated as the next validation target.
+
+Together, these videos show the MVP operating across the four critical modes: online, both hybrid cases, and offline with later synchronization. They also make the current limit explicit: local transport and offline promise creation work, while final reconciliation still needs to be proven with no pending commitment in the next test round.

@@ -1,0 +1,1 @@
+This video compiles the AirPay MVP functional tests recorded on two real Android devices. The POCO X7 Pro runs as sender, and the Samsung Tab S9 FE Plus runs as receiver. The executions were controlled through ADB, not Maestro, with notifications suppressed to keep both screens clean.

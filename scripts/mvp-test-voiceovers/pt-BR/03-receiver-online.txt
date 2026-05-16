@@ -1,0 +1,1 @@
+Cenário três: híbrido com receiver online e sender offline. O Samsung permaneceu conectado e preparado para receber. Antes do envio, o POCO teve Wi-Fi e dados móveis desligados. Esta amostra valida o caso inverso: o pagador está offline, mas o recebedor ainda consegue manter o fluxo híbrido ativo.
